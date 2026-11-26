@@ -1,6 +1,6 @@
 # CTF Writeups
 
-Collection of Fun and Interesting Challenges! I have learnt quite alot from these
+Collection of Fun and Interesting Challenges! 
 
 ## Challenges
 
@@ -12,7 +12,7 @@ CourseRekt uses colliding username IDs and has a race condition in its workload 
 
 ### n00bcak's Last Straw
 
-This challenge uses a buffer overflow to corrupt a linked-list pointer and trigger the registered `SIGSEGV` handler.
+This challenge uses a buffer overflow to corrupt a linked-list pointer and trigger the registered `SIGSEGV` handler. Awarded Top 3 prize for Best Writeup.
 
 - [Challenge files and writeup](NUS-Greyhats-CTF/n00bcaks-last-straw)
 

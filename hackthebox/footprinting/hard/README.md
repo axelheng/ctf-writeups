@@ -1,10 +1,7 @@
 # HTB Academy — Footprinting Hard: NIXHARD
 
-> **Scope:** Authorized HTB training lab.  
-> **Target:** `10.129.202.20` (`NIXHARD`)  
+
 > **Objective:** “Enumerate the server carefully and find the username `HTB` and its password. Then, submit HTB's password as the answer.”  
-> **Evidence limitation:** The output of `SELECT * FROM users;` was not shared. This write-up does **not** invent the final `HTB` password or claim it was verified.  
-> **Redaction:** Recovered credentials and SSH private-key material are omitted.
 
 ## 1. Executive summary
 

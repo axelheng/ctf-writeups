@@ -400,43 +400,6 @@ Meterpreter.
   `hostname`              with Windows CMD        interpreter first
   -----------------------------------------------------------------------
 
-## 8. Practical checklist for future labs
-
--   [ ] Record the target IP, hostname, and whether it can change.
--   [ ] Identify which machine each terminal is connected to.
--   [ ] Check routes and actual TCP services, not only ping.
--   [ ] Record HTTP response headers and important paths.
--   [ ] Distinguish virtual-host issues from tunnel issues.
--   [ ] Treat server technology as a clue, not proof of vulnerability.
--   [ ] Inspect archive structures before making assumptions about URLs.
--   [ ] Read Metasploit module descriptions before selecting modules.
--   [ ] Record exact error messages and what they establish.
--   [ ] Keep confirmed findings separate from hypotheses.
--   [ ] Save reproducible evidence, while excluding credentials, tokens,
-    and unnecessary sensitive data.
-
-## 9. Final reflections
-
-This lab was less about memorizing a single exploit and more about
-understanding the layers involved:
-
-**network access → service discovery → application identification →
-vulnerability hypothesis → validation → interpreting results.**
-
-The most valuable lesson was learning to slow down at the *reasoning*
-stage: understand which machine, protocol, interpreter, application
-path, and tool capability I am dealing with before choosing the next
-action.
-
-### Future improvements
-
-For my next write-up, I want to capture exact command output and
-timestamps as I go, include a simple network diagram, document which
-tests failed, and clearly identify the evidence supporting each
-conclusion.
-
-------------------------------------------------------------------------
-
 *Written from personal HTB lab notes and reconstructed with AI
 assistance. Verify technical details against original lab output before
 publishing.*

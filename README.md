@@ -27,3 +27,6 @@ Write-ups for the Footprinting module, separated by difficulty:
 
 - [Medium](hackthebox/footprinting/medium/README.md)
 - [Hard — NIXHARD](hackthebox/footprinting/hard/README.md)
+### Hack The Box — Shells and Payloads
+
+- [Three-Host Internal Network Lab](hackthebox/shells-and-payloads/three-host-internal-network-lab.md)
